@@ -33,7 +33,7 @@
   "devDependencies": {
     "backbone": "~0.9.10",
     "less": "~1.3.3",
-    "grunt": "~0.3.17",
+    "grunt": "~1.6.2",
     "grunt-contrib": "~0.3.0",
     "grunt-browserify": "~0.1.2"
   },
